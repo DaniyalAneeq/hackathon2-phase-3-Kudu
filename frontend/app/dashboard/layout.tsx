@@ -1,4 +1,5 @@
 import { AppSidebar } from "@/components/app-sidebar";
+import SidebarToggle from "@/components/SidebarToggle";
 import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar";
 
 export default function DashboardLayout({
@@ -10,6 +11,7 @@ export default function DashboardLayout({
     <SidebarProvider defaultOpen={false}>
       <SidebarInset className="">{children}</SidebarInset>
       <AppSidebar side="right" />
+      <SidebarToggle />
     </SidebarProvider>
   );
 }
