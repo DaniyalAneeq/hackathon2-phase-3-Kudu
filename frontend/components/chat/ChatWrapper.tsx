@@ -1,11 +1,11 @@
+"use client";
 
-import SidebarToggle from "../SidebarToggle";
+import Chat from "./Chat";
 
-async function ChatWrapper() {
-
+function ChatWrapper() {
   return (
     <div className="h-full w-full">
-      {/* <Chat profile={profile} /> */}
+      <Chat />
     </div>
   );
 }
